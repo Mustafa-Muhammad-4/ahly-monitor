@@ -28,9 +28,16 @@
       "date": "Sun 29 Nov 2026",
       "tournament": "CAF Confederation Cup 2026/2027",
       "notified_at": "2026-11-26T17:51:29+00:00"
+    },
+    "40430e6845e1dcd4": {
+      "title": "Ghazl Elmahala FC vs Al Ahly FC",
+      "sport": "football",
+      "date": "Thu 10 Dec 2026",
+      "tournament": "ORA League 2026/2027",
+      "notified_at": "2026-12-06T15:54:36+00:00"
     }
   },
-  "last_notified_at": "2026-11-26T17:51:29+00:00",
-  "last_signature": "6f4c77b9b9ef0262",
+  "last_notified_at": "2026-12-06T15:54:36+00:00",
+  "last_signature": "40430e6845e1dcd4",
   "missing_streak": 0
 }
