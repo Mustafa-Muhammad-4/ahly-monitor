@@ -42,9 +42,16 @@
       "date": "Mon 14 Dec 2026",
       "tournament": "ORA League 2026/2027",
       "notified_at": "2026-12-10T18:33:51+00:00"
+    },
+    "684be6bc9a472958": {
+      "title": "Al Ahly FC vs Raja Casablanca",
+      "sport": "football",
+      "date": "Sun 20 Dec 2026",
+      "tournament": "CAF Confederation Cup 2026/2027",
+      "notified_at": "2026-12-15T19:54:55+00:00"
     }
   },
-  "last_notified_at": "2026-12-10T18:33:51+00:00",
-  "last_signature": "bc986749de516fd4",
+  "last_notified_at": "2026-12-15T19:54:55+00:00",
+  "last_signature": "684be6bc9a472958",
   "missing_streak": 0
 }
