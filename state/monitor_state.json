@@ -56,9 +56,16 @@
       "date": "Thu 24 Dec 2026",
       "tournament": "ORA League 2026/2027",
       "notified_at": "2026-12-20T13:42:40+00:00"
+    },
+    "9c5f33583c6c1458": {
+      "title": "Al Ahly FC vs Alithad Alexandria",
+      "sport": "football",
+      "date": "Mon 28 Dec 2026",
+      "tournament": "ORA League 2026/2027",
+      "notified_at": "2026-12-24T19:12:42+00:00"
     }
   },
-  "last_notified_at": "2026-12-20T13:42:40+00:00",
-  "last_signature": "684be6bc9a472958",
+  "last_notified_at": "2026-12-24T19:12:42+00:00",
+  "last_signature": "9c5f33583c6c1458",
   "missing_streak": 0
 }
