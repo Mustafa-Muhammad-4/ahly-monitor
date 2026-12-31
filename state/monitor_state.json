@@ -70,9 +70,23 @@
       "date": "Fri 01 Jan 2027",
       "tournament": "Egypt Cup 2026/2027",
       "notified_at": "2026-12-28T16:16:03+00:00"
+    },
+    "38037803840ea322": {
+      "title": "Egypt vs Argentina",
+      "sport": "football",
+      "date": "Wed 06 Jan 2027",
+      "tournament": "Grand 6",
+      "notified_at": "2026-12-31T16:39:55+00:00"
+    },
+    "f60595602cab8d66": {
+      "title": "Egypt vs Turkey",
+      "sport": "football",
+      "date": "Fri 08 Jan 2027",
+      "tournament": "Grand 6",
+      "notified_at": "2026-12-31T16:39:55+00:00"
     }
   },
-  "last_notified_at": "2026-12-28T16:16:03+00:00",
+  "last_notified_at": "2026-12-31T16:39:55+00:00",
   "last_signature": "37fb729389981b51",
   "missing_streak": 0
 }
