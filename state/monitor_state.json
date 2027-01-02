@@ -84,9 +84,16 @@
       "date": "Fri 08 Jan 2027",
       "tournament": "Grand 6",
       "notified_at": "2026-12-31T16:39:55+00:00"
+    },
+    "075f338d95316f98": {
+      "title": "El Gouna FC vs Al Ahly FC",
+      "sport": "football",
+      "date": "Tue 05 Jan 2027",
+      "tournament": "ORA League 2026/2027",
+      "notified_at": "2027-01-02T02:58:40+00:00"
     }
   },
-  "last_notified_at": "2026-12-31T16:39:55+00:00",
-  "last_signature": "37fb729389981b51",
+  "last_notified_at": "2027-01-02T02:58:40+00:00",
+  "last_signature": "075f338d95316f98",
   "missing_streak": 0
 }
